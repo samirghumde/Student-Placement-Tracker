@@ -195,8 +195,6 @@ I used the **Code0 (CodeZero)** VS Code extension (`https://marketplace.visualst
    - *How it helped:* Identified that static page imports bundled Recharts into the main entry chunk (`730.34 kB`), and recommended lazy-loading route pages while keeping `Layout` and providers eager.
    - *Verified & outcome:* Implemented `React.lazy` and `Suspense` in `App.jsx`, cutting the initial entry bundle to `282.58 kB` (`92.68 kB` gzip) and removing the Vite chunk-size warning.
 
-*(A 5th prompt asking Code0 to draft extra tests in `api.test.js` reviewed the files and hit the extension's plan limit before editing, so the 4 additional integration tests — invalid JWT `401`, CORS `403`, malformed JSON `400`, coerced payloads / oversized search `400` — were added directly and verified with `npm test`.)*
-
 ---
 
 
